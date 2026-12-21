@@ -14,7 +14,8 @@ import {
 } from './components/LandingSections';
 import {GetStartedModal, SpotDetailModal} from './components/Modals';
 import {Navbar} from './components/Navbar';
-import {Language, SITE_COPY} from './data/translations';
+import {SITE_COPY} from './data/translations';
+import type {Language} from './types/vybite';
 
 const LANG_STORAGE_KEY = 'vybite-lang';
 

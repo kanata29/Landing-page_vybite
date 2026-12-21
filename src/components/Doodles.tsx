@@ -96,20 +96,3 @@ export function CurlyArrow({className = 'w-16 h-12 text-[#252525]'}: {className?
     </svg>
   );
 }
-
-export function BurstSticker({
-  label,
-  className = '',
-}: {
-  label: string;
-  className?: string;
-}) {
-  return (
-    <div
-      aria-hidden="true"
-      className={`inline-flex items-center justify-center rounded-full bg-[#FFD43B] border-2 border-[#252525] px-4 py-2 text-xs font-extrabold tracking-tight text-[#252525] shadow-[0_4px_0_0_#252525] select-none ${className}`}
-    >
-      {label}
-    </div>
-  );
-}

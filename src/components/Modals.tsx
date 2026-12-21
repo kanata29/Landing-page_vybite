@@ -1,4 +1,4 @@
-import {FormEvent, useEffect, useState} from 'react';
+import {type FormEvent, useEffect, useState} from 'react';
 import {
   ArrowUpRight,
   CheckCircle2,
@@ -9,7 +9,7 @@ import {
   Tag,
   X,
 } from 'lucide-react';
-import {LocalizedSpot, SiteCopy} from '../data/translations';
+import type {LocalizedSpot, SiteCopy} from '../types/vybite';
 import {FoodImage} from './Doodles';
 
 interface GetStartedModalProps {

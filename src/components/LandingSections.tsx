@@ -1,3 +1,4 @@
+import type {CSSProperties} from 'react';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -11,9 +12,9 @@ import {
   Star,
   Wallet,
 } from 'lucide-react';
-import {SiteCopy} from '../data/translations';
-import {ASSETS} from '../data/vybiteData';
+import {ASSETS} from '../data/assets';
 import {useReveal} from '../hooks/useReveal';
+import type {SiteCopy} from '../types/vybite';
 import {CurlyArrow, FoodImage, SparkleMark, SquiggleUnderline} from './Doodles';
 import {VybiteLogo} from './VybiteLogo';
 
@@ -460,7 +461,7 @@ export function CtaSection({
       }`}
     >
       <div
-        style={{'--vy-rot': '-8deg'} as React.CSSProperties}
+        style={{'--vy-rot': '-8deg'} as CSSProperties}
         className="animate-vy-float-slow pointer-events-none hidden lg:block absolute left-10 top-14 w-36 overflow-hidden rounded-3xl border-2 border-[#252525] bg-white p-1.5 shadow-[0_8px_0_0_#252525]"
       >
         <FoodImage
@@ -471,7 +472,7 @@ export function CtaSection({
       </div>
 
       <div
-        style={{'--vy-rot': '7deg'} as React.CSSProperties}
+        style={{'--vy-rot': '7deg'} as CSSProperties}
         className="animate-vy-float pointer-events-none hidden lg:block absolute right-10 bottom-14 w-36 overflow-hidden rounded-3xl border-2 border-[#252525] bg-white p-1.5 shadow-[0_8px_0_0_#252525]"
       >
         <FoodImage

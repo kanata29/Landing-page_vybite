@@ -1,3 +1,5 @@
+import {ASSETS} from '../data/assets';
+
 interface VybiteLogoProps {
   variant?: 'dark' | 'light';
   className?: string;
@@ -14,7 +16,7 @@ export function VybiteLogo({variant = 'dark', className = ''}: VybiteLogoProps) 
         }`}
       >
         <img
-          src="/assets/aistudio/ICON_VYBITE_222c6f79.jpeg"
+          src={ASSETS.logo}
           alt="Vybite logo"
           className={`h-full w-full object-cover ${
             variant === 'light' ? 'scale-[1.06]' : 'scale-[1.28] mix-blend-multiply'

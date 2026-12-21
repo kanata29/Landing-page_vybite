@@ -1,6 +1,6 @@
 import {useEffect, useState} from 'react';
 import {Menu, X} from 'lucide-react';
-import {Language, SiteCopy} from '../data/translations';
+import type {Language, SiteCopy} from '../types/vybite';
 import {VybiteLogo} from './VybiteLogo';
 
 interface NavbarProps {

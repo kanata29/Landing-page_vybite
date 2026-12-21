@@ -1,7 +1,7 @@
-import {useState} from 'react';
+import {type CSSProperties, useState} from 'react';
 import {Bookmark, Heart, MapPin, Search, Star} from 'lucide-react';
-import {LocalizedSpot, SiteCopy} from '../data/translations';
-import {ASSETS} from '../data/vybiteData';
+import {ASSETS} from '../data/assets';
+import type {CravingTabKey, LocalizedSpot, SiteCopy} from '../types/vybite';
 import {FoodImage, SparkleMark} from './Doodles';
 
 interface HeroPhoneMockupProps {
@@ -19,9 +19,7 @@ export function HeroPhoneMockup({
   onToggleSave,
   onSelectSpot,
 }: HeroPhoneMockupProps) {
-  const [phoneTab, setPhoneTab] = useState<'All' | 'Burgers' | 'Noodles' | 'Cafe' | 'Dessert'>(
-    'All'
-  );
+  const [phoneTab, setPhoneTab] = useState<CravingTabKey>('All');
 
   const filtered =
     phoneTab === 'All' ? spots : spots.filter((spot) => spot.categoryKey === phoneTab);
@@ -53,7 +51,7 @@ export function HeroPhoneMockup({
 
       {/* Floating food sticker 1 — Smash Burger */}
       <div
-        style={{'--vy-rot': '-7deg'} as React.CSSProperties}
+        style={{'--vy-rot': '-7deg'} as CSSProperties}
         className="animate-vy-float pointer-events-none absolute -left-2 sm:-left-10 top-10 z-20 hidden sm:flex flex-col items-center rounded-2xl border-2 border-[#252525] bg-white p-1.5 shadow-[0_8px_0_0_#252525]"
       >
         <div className="h-16 w-16 overflow-hidden rounded-xl bg-[#FFF9E8]">
@@ -71,7 +69,7 @@ export function HeroPhoneMockup({
 
       {/* Floating food sticker 2 — Iced Coffee */}
       <div
-        style={{'--vy-rot': '8deg'} as React.CSSProperties}
+        style={{'--vy-rot': '8deg'} as CSSProperties}
         className="animate-vy-float-slow pointer-events-none absolute -right-2 sm:-right-9 top-24 z-20 hidden sm:flex flex-col items-center rounded-2xl border-2 border-[#252525] bg-white p-1.5 shadow-[0_8px_0_0_#252525]"
       >
         <div className="h-16 w-16 overflow-hidden rounded-xl bg-[#FFF9E8]">
@@ -89,7 +87,7 @@ export function HeroPhoneMockup({
 
       {/* Floating food sticker 3 — Mango Croffle */}
       <div
-        style={{'--vy-rot': '-5deg'} as React.CSSProperties}
+        style={{'--vy-rot': '-5deg'} as CSSProperties}
         className="animate-vy-float pointer-events-none absolute -right-2 sm:-right-7 bottom-12 z-20 hidden sm:flex items-center gap-2.5 rounded-2xl border-2 border-[#252525] bg-[#FFF9E8] px-3 py-2 shadow-[0_6px_0_0_#252525]"
       >
         <div className="h-11 w-11 overflow-hidden rounded-xl border border-[#252525]/15">
